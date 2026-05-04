@@ -1,5 +1,6 @@
 Hi, I'm Davi Cunha 👋
 
+Financial Advisor, CEA
 💼 Finance & Banking
 📊 Learning Data Analytics
 🤖 Interested in AI & Automation
