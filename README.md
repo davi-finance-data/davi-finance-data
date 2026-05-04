@@ -1,16 +1,31 @@
-## Hi there 👋
+Hi, I'm Davi Cunha 👋
 
-<!--
-**davi-finance-data/davi-finance-data** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💼 Finance & Banking
+📊 Learning Data Analytics
+🤖 Interested in AI & Automation
 
-Here are some ideas to get you started:
+🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Relationship Manager @ Bradesco
+
+Focused on financial data and analytics
+
+Building projects with Python and SQL
+
+📌 Goals
+
+Create data-driven financial solutions
+
+🛠️ Skills 
+
+Python
+
+SQL
+
+Data Analysis
+
+Financial Market
+
+📂 Projects
+
+Coming soon...
